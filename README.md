@@ -67,3 +67,7 @@ As cópias não estão no repositório: os notebooks as geram. O ruído não ace
 - [SmartNoise](https://github.com/opendp/smartnoise-sdk), [private-pgm](https://github.com/ryan112358/private-pgm) e [Anonymeter](https://github.com/statice/anonymeter).
 
 As bases são públicas e já vêm sem identificação. Os ataques só contam acertos. Não use este código para tentar identificar ninguém.
+
+## Licença
+
+O código e os textos deste repositório estão sob a [licença MIT](LICENSE). As bases de dados seguem as licenças de quem as publicou.

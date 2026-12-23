@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se usar este projeto, cite como abaixo."
+title: "Dados sintéticos com privacidade: MST e AIM contra ataques, em duas bases públicas"
+type: software
+authors:
+  - family-names: "Ribeiro"
+    given-names: "João Maykom"
+license: MIT
+repository-code: "https://github.com/Joao-Maykom-Ribeiro/dados-sinteticos-privacidade"
