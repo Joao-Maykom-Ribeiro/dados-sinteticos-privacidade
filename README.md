@@ -1,5 +1,7 @@
 # Dados sintéticos que não entregam ninguém
 
+[![DOI: 10.5281/zenodo.25580950](https://zenodo.org/badge/DOI/10.5281/zenodo.25580950.svg)](https://doi.org/10.5281/zenodo.25580950)
+
 *English summary: differentially private synthetic data (MST and AIM) on two public datasets, attacked with singling-out, linkability and inference attacks, comparing people with rare and common attributes. CPU only. Also documents two library defects we had to work around. Results and limitations below.*
 
 Dá para trocar uma tabela com dados de pessoas por uma cópia falsa que ainda sirva para treinar um modelo, sem expor quem está nela? E as pessoas raras, correm mais risco?
@@ -67,6 +69,12 @@ As cópias não estão no repositório: os notebooks as geram. O ruído não ace
 - [SmartNoise](https://github.com/opendp/smartnoise-sdk), [private-pgm](https://github.com/ryan112358/private-pgm) e [Anonymeter](https://github.com/statice/anonymeter).
 
 As bases são públicas e já vêm sem identificação. Os ataques só contam acertos. Não use este código para tentar identificar ninguém.
+
+## Como citar
+
+> Ribeiro, João Maykom (2026). *Dados sintéticos com privacidade: MST e AIM contra ataques, em duas bases públicas* (v1.0.0). Zenodo. [doi.org/10.5281/zenodo.25580950](https://doi.org/10.5281/zenodo.25580950)
+
+Esse DOI é o da versão 1.0.0. Para citar o projeto em qualquer versão, use [10.5281/zenodo.25580949](https://doi.org/10.5281/zenodo.25580949).
 
 ## Licença
 

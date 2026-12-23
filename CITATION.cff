@@ -7,3 +7,6 @@ authors:
     given-names: "João Maykom"
 license: MIT
 repository-code: "https://github.com/Joao-Maykom-Ribeiro/dados-sinteticos-privacidade"
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25580950"
