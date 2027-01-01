@@ -7,3 +7,7 @@ copias_hospital/
 /passo*.png
 /resultado_aim_*.csv
 *.fazendo
+ataque_de_presenca/adult.csv
+ataque_de_presenca/notas_*.npz
+ataque_de_presenca/*.json
+ataque_de_presenca/*.png

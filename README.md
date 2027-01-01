@@ -25,7 +25,7 @@ Utilidade é quanto do ganho do modelo treinado nos dados reais a cópia preserv
 
 ## Limites
 
-- Isso não prova que as cópias são seguras. Os ataques são genéricos, e nenhum foi feito sob medida para o MST ou o AIM.
+- Isso não prova que as cópias são seguras. Os ataques são genéricos, e nenhum foi feito sob medida para o MST ou o AIM. Um [ataque mais forte](ataque_de_presenca/) já acerta acima do chute com ε = 5.
 - Uma vantagem pequena, de até uns 2 pontos contra os raros, passaria sem ser vista.
 - São 3 cópias por caso, menos no AIM do hospital: 2 por caso, e 1 com ε 20.
 - O AIM rodou com 3 rodadas por coluna. O padrão da biblioteca é 16, mas levaria mais de uma hora por cópia.
@@ -57,6 +57,8 @@ Rode nesta ordem, na mesma pasta:
 | `passo3_hospital.ipynb` | o mesmo com a base de hospital | uns 45 min |
 | `gerar_aim.py` | cópias com o AIM nas duas bases | umas 4 h |
 | `passo4_aim.ipynb` | AIM contra MST | uns 20 min |
+
+A pasta [`ataque_de_presenca/`](ataque_de_presenca/) tem um estudo à parte: um ataque mais forte, que tenta descobrir quem estava na tabela original.
 
 O passo 3 e o AIM usam até uns 4 GB de memória por processo. Se faltar, defina `NUCLEOS=2` (passo 3) ou `PROCESSOS=1` (AIM).
 
